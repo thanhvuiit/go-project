@@ -1,0 +1,3 @@
+# Default configuration
+app_name: yourapp
+port: 8080
